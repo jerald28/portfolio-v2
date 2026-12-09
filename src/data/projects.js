@@ -3,6 +3,68 @@ export const ROLE = 'Figma design and prototyping + front-end development'
 
 export const projects = [
   {
+    "slug": "kislap",
+    "title": "Kislap: Free Online Photo Booth",
+    "category": "Web App · Personal Project",
+    "summary": "A free photo booth in the browser: take photos with your camera or add your own, then dress them in 49 layouts, 48 templates and 22 filters, and save a high-resolution print.",
+    "tags": [
+      "React",
+      "Vite",
+      "Supabase",
+      "Vercel"
+    ],
+    "role": "Design and development",
+    "live": "https://kislap-studio.vercel.app/",
+    "cover": "images/projects/kislap/cover.jpg",
+    "description": [
+      "Kislap is a free online photo booth with a classic, velvet-curtain look. There is no sign-up, no app and no watermark, and photos stay on the visitor's device unless they choose to share one.",
+      "In the studio, people take photos with a 3, 5 or 10 second countdown or add pictures they already have, then pick from 49 layouts (strips, grids, collages, hearts and circles), 48 templates (classic, retro, 80s, 2000s and Filipino barkada trading cards with funny powers) and 22 film-style filters. Stickers, captions and the date finish the print, which saves as a high-resolution JPG, with special handling so it saves properly on iPhone and in in-app browsers.",
+      "Visitors can also hang their print on a shared wall on the front page. Each post waits for review on a private owner page, and anyone can report a print. The site is prerendered for search engines, loads quickly on slow phones, and is built with React, a Supabase back end and Vercel hosting."
+    ],
+    "features": [
+      "Live camera with countdown, or add your own photos",
+      "49 layouts, 48 templates and 22 filters",
+      "Barkada trading card templates with funny powers",
+      "Stickers, captions and date, with undo",
+      "High-resolution save that works on iPhone and Android",
+      "Shared wall with review, reporting and a secure owner page",
+      "Fast on slow phones, with search-friendly prerendered pages",
+      "Responsive on desktop, tablet and mobile"
+    ],
+    "screenshots": [
+      {
+        "src": "images/projects/kislap/desktop_1.jpg",
+        "caption": "Front page",
+        "mobile": false
+      },
+      {
+        "src": "images/projects/kislap/studio_cards.jpg",
+        "caption": "Studio with a barkada card template",
+        "mobile": false
+      },
+      {
+        "src": "images/projects/kislap/studio_filters.jpg",
+        "caption": "Studio with a synthwave strip and filters",
+        "mobile": false
+      },
+      {
+        "src": "images/projects/kislap/desktop_2.jpg",
+        "caption": "Shared wall and templates",
+        "mobile": false
+      },
+      {
+        "src": "images/projects/kislap/mobile_1.jpg",
+        "caption": "Mobile front page",
+        "mobile": true
+      },
+      {
+        "src": "images/projects/kislap/mobile_2.jpg",
+        "caption": "Mobile studio",
+        "mobile": true
+      }
+    ]
+  },
+  {
     "slug": "elvion",
     "title": "Elvion: Natural Skincare E-Commerce",
     "category": "E-commerce",
