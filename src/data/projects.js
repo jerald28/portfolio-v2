@@ -65,6 +65,73 @@ export const projects = [
     ]
   },
   {
+    "slug": "pesus",
+    "title": "Pesus: Expense Tracker for the Philippines",
+    "category": "Web App · PWA · Personal Project",
+    "summary": "A free expense tracker for everyday spending in pesos: log an expense in a few taps, see today, this week and this month by category, and stay under a monthly budget.",
+    "tags": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Firebase"
+    ],
+    "role": "Design and development",
+    "live": "https://pesustracker.vercel.app/",
+    "cover": "images/projects/pesus/cover.jpg",
+    "description": [
+      "Pesus answers a simple question: where did my pesos go? It is a free expense tracker made for everyday spending in the Philippines, from jeep fares and iced kape to bills and groceries.",
+      "People sign in with Google, then add an expense with an amount, a description, a date and a category. The dashboard shows what was spent today, this week and this month, the top categories, and a monthly budget bar with what is left and the daily average. The ledger lets them search and filter past expenses by period and category.",
+      "Pesus installs on Android and iPhone straight from the browser as a progressive web app, syncs across devices through Firebase, and has light and dark mode, other currencies, and backup and restore to a file. The landing page is rendered ahead of time so it opens fast and is easy for search engines to read."
+    ],
+    "features": [
+      "Quick expense logging with categories and notes",
+      "Dashboard for today, this week and this month",
+      "Monthly budget with progress and daily average",
+      "Ledger with search and filters",
+      "Google sign-in with cloud sync",
+      "Installable on Android and iPhone, no app store",
+      "Light and dark mode, backup and restore",
+      "Prerendered, search-friendly landing page"
+    ],
+    "screenshots": [
+      {
+        "src": "images/projects/pesus/desktop_hero.jpg",
+        "caption": "Landing page",
+        "mobile": false
+      },
+      {
+        "src": "images/projects/pesus/desktop_steps.jpg",
+        "caption": "How it works",
+        "mobile": false
+      },
+      {
+        "src": "images/projects/pesus/desktop_faq.jpg",
+        "caption": "Questions",
+        "mobile": false
+      },
+      {
+        "src": "images/projects/pesus/mobile_dashboard.jpg",
+        "caption": "Dashboard",
+        "mobile": true
+      },
+      {
+        "src": "images/projects/pesus/mobile_ledger.jpg",
+        "caption": "Ledger",
+        "mobile": true
+      },
+      {
+        "src": "images/projects/pesus/mobile_add.jpg",
+        "caption": "Add an expense",
+        "mobile": true
+      },
+      {
+        "src": "images/projects/pesus/mobile_dark.jpg",
+        "caption": "Dark mode",
+        "mobile": true
+      }
+    ]
+  },
+  {
     "slug": "elvion",
     "title": "Elvion: Natural Skincare E-Commerce",
     "category": "E-commerce",
